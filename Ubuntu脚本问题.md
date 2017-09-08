@@ -2,4 +2,4 @@
 `[: XXXX: unexpected operator`
 ### 解决办法：
 `sudo dpkg-reconfigure dash` </br>
-运行该命令，选择no。即可。
+### 运行该命令，选择no。即可。
